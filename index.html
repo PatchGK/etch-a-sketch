@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reilly's Etch-A-Sketch</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="etch.png">
+</head>
+<body>
+    <div class="section" id="header">
+        <h1>Please Play with My Etch-A-Sketch!</h1>
+    </div>
+    <div class="section" id="mainSection">
+        <div id="controls">
+            <button id="clear">Clear Canvas</button>
+            Color Mode:
+            <label>
+                <input type="checkbox" id="colorSwitch">
+                <span class="slider"></span>
+            </label>
+            <div class="slider-container">
+                <input type="range" id="gridSize" min="2" max="100" value="16">
+                <span id="gridSizeValue">16 x 16</span>
+            </div>
+        </div>
+        <div id="canvasContainer">
+        </div>
+    </div>
+    <div class="section" id="footer">`
+        <p>Created by Reilly Burton</p>
+    </div>
+        
+    <script src="script.js"></script>
+</body>
+</html>
